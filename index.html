@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#05070D" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Mafiya Jannat — A Beautiful Possibility</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230A1732'/%3E%3Cg transform='translate(32 32)'%3E%3Ccircle r='18' fill='%2375AFFF' opacity='0.22'/%3E%3Cg fill='%23F8F7F0'%3E%3Cpath d='M0 0 C-7 -7 -6 -17 0 -22 C6 -17 7 -7 0 0Z'/%3E%3Cpath d='M0 0 C-7 -7 -6 -17 0 -22 C6 -17 7 -7 0 0Z' transform='rotate(72)'/%3E%3Cpath d='M0 0 C-7 -7 -6 -17 0 -22 C6 -17 7 -7 0 0Z' transform='rotate(144)'/%3E%3Cpath d='M0 0 C-7 -7 -6 -17 0 -22 C6 -17 7 -7 0 0Z' transform='rotate(216)'/%3E%3Cpath d='M0 0 C-7 -7 -6 -17 0 -22 C6 -17 7 -7 0 0Z' transform='rotate(288)'/%3E%3C/g%3E%3Ccircle r='4.2' fill='%23E8EDF5'/%3E%3C/g%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="mobile-viewport" class="mobile-viewport">
+    <!-- Layer 1: Midnight Sky, Moonlight Rays, Fog, Silhouettes & Scene-Specific Jasmine Art -->
+    <div id="cinematic-bg" class="cinematic-bg" aria-hidden="true">
+      <div class="sky-gradient"></div>
+      <div class="moonlight-halo" id="moonlight-halo"></div>
+      <div class="light-rays" id="light-rays">
+        <span class="ray ray-1"></span>
+        <span class="ray ray-2"></span>
+        <span class="ray ray-3"></span>
+      </div>
+      <div class="atmospheric-fog"></div>
+      <div id="scene-botanical-stage" class="scene-botanical-stage"></div>
+      <svg class="garden-silhouette" viewBox="0 0 430 120" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="silhouetteGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#090D18" stop-opacity="0.88" />
+            <stop offset="100%" stop-color="#05070D" stop-opacity="1" />
+          </linearGradient>
+        </defs>
+        <path d="M0,120 L0,64 C95,20 175,92 275,52 C345,24 395,58 430,42 L430,120 Z" fill="url(#silhouetteGrad)" />
+      </svg>
+    </div>
+
+    <!-- Layer 2: Distant Jasmine Petals -->
+    <div id="petal-layer-distant" class="petal-layer petal-layer-distant" aria-hidden="true"></div>
+
+    <!-- Layer 3: GPU Particle & Light Canvas Engine -->
+    <canvas id="particle-canvas" class="particle-canvas" aria-hidden="true"></canvas>
+
+    <!-- Layer 4: Mid & Foreground Falling Jasmine Petals -->
+    <div id="petal-layer-mid" class="petal-layer petal-layer-mid" aria-hidden="true"></div>
+    <div id="petal-layer-fore" class="petal-layer petal-layer-fore" aria-hidden="true"></div>
+
+    <!-- Layer 5: Safe-Area Interactive Story Shell -->
+    <main class="story-shell">
+      <header class="top-bar">
+        <div id="progress-indicator" class="progress-indicator" role="status" aria-live="polite"></div>
+        <button
+          id="sound-toggle"
+          class="sound-toggle"
+          type="button"
+          aria-label="Enable ambient sound"
+          aria-pressed="false"
+        >
+          <svg id="icon-sound-off" class="sound-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+            <line x1="22" y1="9" x2="16" y2="15" />
+            <line x1="16" y1="9" x2="22" y2="15" />
+          </svg>
+          <svg id="icon-sound-on" class="sound-icon hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+          </svg>
+        </button>
+      </header>
+
+      <section id="scene-container" class="scene-container" aria-live="polite"></section>
+    </main>
+
+    <!-- Layer 6: Non-blocking Touch Ripple & Petal Burst Layer -->
+    <div id="touch-effects-layer" class="touch-effects-layer" aria-hidden="true"></div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

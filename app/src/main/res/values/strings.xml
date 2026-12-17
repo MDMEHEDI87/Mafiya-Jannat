@@ -1,0 +1,116 @@
+<resources>
+    <string name="app_name">A Possibility</string>
+
+    <!-- Controls & Accessibility -->
+    <string name="cd_sound_on">Mute ambient sound</string>
+    <string name="cd_sound_off">Enable ambient sound</string>
+    <string name="cd_jasmine_illustration">White jasmine blossom in midnight moonlight</string>
+    <string name="sound_label_on">Sound On</string>
+    <string name="sound_label_off">Sound Off</string>
+    <string name="progress_chapter_format">Chapter %1$d of %2$d</string>
+    <string name="share_reply_button">Share Reply</string>
+    <string name="share_reply_chooser">Send a reply to Mehedi</string>
+    <string name="saved_choice_note">Your response has been saved</string>
+
+    <!-- Scene 1 -->
+    <string name="scene1_headline">Some Beginnings Are Unexpected.</string>
+    <string name="scene1_body">Sometimes, a simple conversation can make you curious about what might come next.</string>
+    <string name="scene1_reveal_name">Mafiya Jannat</string>
+    <string name="scene1_reveal_subtitle">A Little Something From My Heart</string>
+    <string name="scene1_button">Begin This Little Journey</string>
+
+    <!-- Scene 2 -->
+    <string name="scene2_eyebrow">Chapter II · A New Beginning</string>
+    <string name="scene2_headline">Every Story Starts Somewhere.</string>
+    <string name="scene2_body_1">We only started talking recently.</string>
+    <string name="scene2_body_2">Yet, I found myself wanting to know a little more about you.</string>
+    <string name="scene2_body_3">Sometimes, an unexpected beginning is worth exploring.</string>
+    <string name="scene2_button">Continue</string>
+
+    <!-- Scene 3 -->
+    <string name="scene3_eyebrow">Chapter III · A Little Curiosity</string>
+    <string name="scene3_headline">Curiosity Can Be Beautiful.</string>
+    <string name="scene3_body_1">I don\'t know everything about you, and I won\'t pretend that I do.</string>
+    <string name="scene3_body_2">But I would genuinely like to discover the person behind the conversations.</string>
+    <string name="scene3_body_3">Your thoughts, your dreams, your interests, and the little things that make you unique.</string>
+    <string name="scene3_button">There\'s More</string>
+
+    <!-- Scene 4 -->
+    <string name="scene4_eyebrow">Chapter IV · Getting To Know You</string>
+    <string name="scene4_headline">Not Rushing. Just Discovering.</string>
+    <string name="scene4_body_1">I believe meaningful connections take time.</string>
+    <string name="scene4_body_2">There is so much more to learn about someone than what a few conversations can reveal.</string>
+    <string name="scene4_body_3">I would rather take the time to know you genuinely than rush into something without understanding it.</string>
+    <string name="scene4_button">Keep Going</string>
+
+    <!-- Scene 5 -->
+    <string name="scene5_eyebrow">Chapter V · A Thought</string>
+    <string name="scene5_headline">Something About This Beginning Caught My Attention.</string>
+    <string name="scene5_body_1">I know we have only recently started talking.</string>
+    <string name="scene5_body_2">But I felt like being honest about my interest rather than keeping it to myself.</string>
+    <string name="scene5_body_3">I would like the opportunity to know you better.</string>
+    <string name="scene5_button">Continue</string>
+
+    <!-- Scene 6 -->
+    <string name="scene6_eyebrow">Chapter VI · Beyond Today</string>
+    <string name="scene6_headline">What If Something Meaningful Begins Here?</string>
+    <string name="scene6_body_1">I am not talking about rushing into promises.</string>
+    <string name="scene6_body_2">I am talking about two people getting to know each other, understanding each other, and discovering whether they could build something genuine.</string>
+    <string name="scene6_body_3">Something that could grow naturally with time.</string>
+    <string name="scene6_button">One More Thought</string>
+
+    <!-- Scene 7 -->
+    <string name="scene7_eyebrow">Chapter VII · A Possibility</string>
+    <string name="scene7_headline">Somewhere Beyond Ordinary Conversations…</string>
+    <string name="scene7_body_1">I sometimes wonder whether a connection that starts so simply could eventually become something truly meaningful.</string>
+    <string name="scene7_body_2">Perhaps something deeper than friendship.</string>
+    <string name="scene7_body_3">Perhaps, one day, a partnership built on trust, respect, understanding, and mutual care.</string>
+    <string name="scene7_body_4">But that possibility should belong to both of us, not just me.</string>
+    <string name="scene7_button">Continue</string>
+
+    <!-- Scene 8 -->
+    <string name="scene8_eyebrow">Chapter VIII · Just Honesty</string>
+    <string name="scene8_headline">Your Feelings Matter.</string>
+    <string name="scene8_body_1">Mafiya, I don\'t expect you to feel the same way just because I am sharing mine.</string>
+    <string name="scene8_body_2">I respect your comfort, your boundaries, and your choices.</string>
+    <string name="scene8_body_3">You are free to say yes, no, or that you would rather take your time.</string>
+    <string name="scene8_body_4">I would prefer an honest answer over an answer given out of pressure.</string>
+    <string name="scene8_button">One Question Remains</string>
+
+    <!-- Scene 9 -->
+    <string name="scene9_eyebrow">MAFIYA JANNAT</string>
+    <string name="scene9_headline">Can I Ask You Something?</string>
+    <string name="scene9_body_1">I don\'t want to rush into labels or promises.</string>
+    <string name="scene9_body_2">But I would love to explore the possibility of building something meaningful with you.</string>
+    <string name="scene9_body_3">Something based on trust, respect, friendship, understanding, and genuine care.</string>
+    <string name="scene9_body_4">And if life allows us to grow together, perhaps one day we could become each other\'s lifelong partner.</string>
+    <string name="scene9_question">Would You Like to Explore That Possibility With Me?</string>
+    <string name="scene9_choice_yes">YES, LET\'S EXPLORE IT</string>
+    <string name="scene9_choice_no">I DON\'T FEEL THE SAME</string>
+    <string name="scene9_choice_time">I\'D LIKE MORE TIME</string>
+
+    <!-- Scene 10: Endings -->
+    <string name="ending_yes_title">A BEAUTIFUL BEGINNING</string>
+    <string name="ending_yes_body_1">Thank you for being open to this possibility, Mafiya.</string>
+    <string name="ending_yes_body_2">Let\'s take our time, understand each other, and let something meaningful grow naturally.</string>
+    <string name="ending_yes_body_3">No rushing. No unrealistic promises.</string>
+    <string name="ending_yes_body_4">Just two people discovering what they could become together.</string>
+    <string name="ending_yes_signature">With warmth,\nMehedi Hasan</string>
+    <string name="ending_yes_share">Hi Mehedi, I went through your little journey. I\'d like to explore this possibility with you, slowly and thoughtfully.</string>
+
+    <string name="ending_no_title">THANK YOU FOR YOUR HONESTY</string>
+    <string name="ending_no_body_1">I respect how you feel, Mafiya.</string>
+    <string name="ending_no_body_2">Thank you for taking the time to read what I wanted to share.</string>
+    <string name="ending_no_body_3">I genuinely wish you happiness and good things ahead.</string>
+    <string name="ending_no_body_4">Take care.</string>
+    <string name="ending_no_signature">Mehedi Hasan</string>
+    <string name="ending_no_share">Hi Mehedi, thank you for sharing your thoughts so respectfully. I don\'t feel the same way, and I appreciate your honesty.</string>
+
+    <string name="ending_time_title">THERE\'S NO RUSH</string>
+    <string name="ending_time_body_1">Take the time you need, Mafiya.</string>
+    <string name="ending_time_body_2">I appreciate your honesty.</string>
+    <string name="ending_time_body_3">Getting to know each other should never feel like a deadline or an obligation.</string>
+    <string name="ending_time_body_4">Let\'s allow things to unfold naturally.</string>
+    <string name="ending_time_signature">Mehedi Hasan</string>
+    <string name="ending_time_share">Hi Mehedi, thank you for something so thoughtful. I\'d like a little more time to get to know each other naturally, with no rush.</string>
+</resources>

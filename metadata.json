@@ -1,0 +1,6 @@
+{
+  "name": "A Possibility",
+  "description": "An interactive midnight-blue and white-jasmine romantic keepsake created by Mehedi Hasan for Mafiya Jannat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
